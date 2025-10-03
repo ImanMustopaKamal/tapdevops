@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="/">Technical Test App</a>
+      </div>
+    </nav>
+
+    <div class="container mt-4">
+      <h1 class="text-center mb-4"><%= title %></h1>
+
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">📊 Population Chart</h5>
+              <p class="card-text">
+                Visualisasi data penduduk Indonesia tahun 2024 dengan grafik
+                interaktif.
+              </p>
+              <a href="/population" class="btn btn-primary">Lihat Grafik</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">🔗 Kafka Messaging</h5>
+              <p class="card-text">
+                Producer dan Consumer untuk Kafka message queue dengan dashboard
+                real-time.
+              </p>
+              <a href="/kafka" class="btn btn-success">Kafka Dashboard</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">🌿 Branching Strategy</h5>
+              <p class="card-text">
+                Strategi Git branching untuk menghindari conflict dan maintain
+                code quality.
+              </p>
+              <a href="/branching" class="btn btn-info">Lihat Strategy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

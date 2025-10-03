@@ -1,0 +1,104 @@
+{
+  "year": 2024,
+  "totalPopulation": 279000000,
+  "growthRate": 1.02,
+  "populationDensity": 147,
+  "urbanPopulation": 58.4,
+  "ruralPopulation": 41.6,
+  "medianAge": 31.2,
+  "lifeExpectancy": 73.5,
+  "ageDistribution": [
+    {
+      "ageGroup": "0-14",
+      "percentage": 23.5,
+      "population": 65565000,
+      "color": "#FF6384"
+    },
+    {
+      "ageGroup": "15-24",
+      "percentage": 16.8,
+      "population": 46872000,
+      "color": "#36A2EB"
+    },
+    {
+      "ageGroup": "25-54",
+      "percentage": 42.3,
+      "population": 118017000,
+      "color": "#FFCE56"
+    },
+    {
+      "ageGroup": "55-64",
+      "percentage": 10.2,
+      "population": 28458000,
+      "color": "#4BC0C0"
+    },
+    {
+      "ageGroup": "65+",
+      "percentage": 7.2,
+      "population": 20088000,
+      "color": "#9966FF"
+    }
+  ],
+  "regionalDistribution": [
+    {
+      "region": "Java",
+      "percentage": 56.1,
+      "population": 156519000,
+      "density": 1176,
+      "color": "#FF6384"
+    },
+    {
+      "region": "Sumatra",
+      "percentage": 21.7,
+      "population": 60543000,
+      "density": 96,
+      "color": "#36A2EB"
+    },
+    {
+      "region": "Sulawesi",
+      "percentage": 7.3,
+      "population": 20367000,
+      "density": 91,
+      "color": "#FFCE56"
+    },
+    {
+      "region": "Kalimantan",
+      "percentage": 6.1,
+      "population": 17019000,
+      "density": 28,
+      "color": "#4BC0C0"
+    },
+    {
+      "region": "Bali & Nusa Tenggara",
+      "percentage": 5.8,
+      "population": 16182000,
+      "density": 188,
+      "color": "#9966FF"
+    },
+    {
+      "region": "Maluku & Papua",
+      "percentage": 3.0,
+      "population": 8370000,
+      "density": 11,
+      "color": "#FF9F40"
+    }
+  ],
+  "yearlyGrowth": [
+    { "year": 2020, "population": 270200000, "growth": 1.07 },
+    { "year": 2021, "population": 272300000, "growth": 1.05 },
+    { "year": 2022, "population": 274300000, "growth": 1.04 },
+    { "year": 2023, "population": 276600000, "growth": 1.03 },
+    { "year": 2024, "population": 279000000, "growth": 1.02 }
+  ],
+  "genderDistribution": {
+    "male": 50.2,
+    "female": 49.8
+  },
+  "economicData": {
+    "workingAgePopulation": 68.5,
+    "dependencyRatio": 45.2,
+    "laborForceParticipation": 69.8
+  },
+  "source": "BPS Projection 2024",
+  "lastUpdated": "2024-01-01"
+}
